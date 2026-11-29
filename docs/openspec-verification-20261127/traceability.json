@@ -461,5 +461,6 @@
   "archivePerformed": true,
   "lastVerified": "2026-11-29",
   "verificationBaseline": "b73d8a6443c829a8ca38229ed03d38ef55643405",
-  "formSubmissionPending": true
+  "formSubmissionPending": false,
+  "formSubmissionEvidence": "docs/submission-20261129/README.md"
 }

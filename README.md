@@ -2,7 +2,7 @@
 
 以 Google Sheets Guided Notes 為題目來源的課堂搶答系統，支援老師、學生組別、單題／題組、速度／公平模式、線上原格寫回及 CSV。
 
-**目前狀態：** PR49 已核准合併；兩人心得與兩組 Demo（OpenSpec 4:32、SpecKit 4:01）已有交付核對。產品程式自最終回歸後未變，原有 222 項完整測試及 91 項瀏覽器檢查證據保留。[最終 Verify／Archive](docs/final-verification-20261129/README.md)已在本收尾分支完成，待另一人 review 合併後結案 #22。OpenSpec 資料已由使用者交給 SpecKit 組長，表單成功提交仍由 #25 追蹤。
+**目前狀態：** 產品實作、驗收、兩人心得與 Demo、最終 Verify／Sync／Archive 均已完成並隨 PR49／51 合併，48/48 任務完成。組長已提交助教表單，使用者提供[成功確認畫面](docs/submission-20261129/README.md)，#25 依提交證據結案。原有 222 項完整測試及 91 項瀏覽器檢查證據保留，產品程式未變。
 
 - [完整產品規格](spec.md)：原第一版產品需求加上已確認的跨組對齊規則，現行 v1.3，開發方法採 OpenSpec。
 - [提案](openspec/changes/archive/2026-11-29-build-classroom-buzzer/proposal.md)：目的與能力範圍。
@@ -161,9 +161,8 @@ openspec validate --specs --strict
 
 [GitHub issues](https://github.com/Boyu00/classroom-buzzer-system-openspec/issues) 是協作追蹤依據。各自以自己的帳號開 branch、PR，由另一位 review；每個 PR 的作者、審閱者與意見連結見 [docs/collaboration.md](docs/collaboration.md)。
 
-## 下一步
+## 交付完成
 
-1. review 本次 [最終 Verify／Archive](docs/final-verification-20261129/README.md)；合併後結案 #22。#23／24 以已合併 PR49 及正式核准為完成依據。
-2. OpenSpec 填表資料已交 SpecKit 組長，由組長收齊兩組資料後提交助教表單；AI 紀錄必須是原始 session log ZIP，摘要連結只作補充。等待成功回條才關 #25。
-3. 交付附件、影片與[填表交接](docs/delivery-20261129/form-handoff.txt)已保留。原始紀錄 ZIP 僅供表單交付，未放進 GitHub。
-4. 本機變更仍須 commit、push、PR review 合併才會進入 main。
+PR49 與 PR51 已由另一位組員核准並合併；#22～24 已結案，#25 依組長提交成功確認結案。[提交證據](docs/submission-20261129/README.md)、[最終 Verify／Archive](docs/final-verification-20261129/README.md)與[交付附件](docs/delivery-20261129/README.md)均保留供追溯。原始 session log ZIP 透過表單交付，未納入 GitHub。
+
+本次提交確認文件循 PR 供另一位 review，不變更產品或已歸檔規格。
