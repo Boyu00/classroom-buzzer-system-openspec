@@ -56,3 +56,6 @@ https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/eviden
 
 【2026-11-29 最終交接更新】
 使用者確認 OpenSpec 填表內容與資料已交 SpecKit 組長。PR49 已核准合併，Boyu00 已實際播放確認本組影片。SpecKit 影片：https://www.youtube.com/watch?v=G2GbGRtLTDc ，4:01；使用者已確認必要畫面都有呈現。組長負責統一提交，尚待成功回條；前文「尚未核對 SpecKit 影片」等為先前歷史狀態。
+
+【提交完成更新】
+2026-11-29 使用者確認組長已提交，並提供顯示「已繳交作業，祝期末順利！」的成功畫面。證據保存於 docs/submission-20261129/，#25 依證據結案。先前待提交的敘述為歷史交接狀態。

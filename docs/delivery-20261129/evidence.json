@@ -18,8 +18,9 @@
   },
   "form": {
     "responsible": "第23組組長（SpecKit 小組）",
-    "submitted": false,
-    "handoffConfirmedByUser": true
+    "submitted": true,
+    "handoffConfirmedByUser": true,
+    "confirmationEvidence": "docs/submission-20261129/evidence.json"
   },
   "archivePerformed": false,
   "memberBReflection": {

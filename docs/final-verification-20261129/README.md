@@ -23,3 +23,7 @@
 ## Archive
 
 歸檔目標：`openspec/changes/archive/2026-11-29-build-classroom-buzzer/`。主規格已同步，採 Archive now，保留 `.openspec.yaml` 及所有 change 產物。歸檔後檢查活動 change 清單、五份主規格、相對連結與 git diff；實際結果見 archive-checks.json。issue22 由本次 PR review 合併後結案，不能把分支成果說成已合併 main。
+
+## 2026-11-29 表單已繳交（最新狀態）
+
+PR51 已核准合併，Verify／Sync／Archive 已進 main、#22～24 已結案。使用者本輪回報組長已提交助教表單並提供[成功畫面](../submission-20261129/README.md)，#25 依證據結案；前述「待組長提交」為歷史狀態。此畫面未呈現逐欄內容或附件清單，不宣稱 AI 已逐項稽核表單。
