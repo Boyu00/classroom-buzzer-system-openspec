@@ -441,7 +441,7 @@
         "docs/final-regression-20261127/README.md",
         "docs/delivery-20261129/README.md"
       ],
-      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
+      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得已由PR49 review補交；原始紀錄交接、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
     },
     {
       "id": "DC-06",
@@ -450,12 +450,12 @@
       "evidence": [
         "docs/delivery-20261129/README.md"
       ],
-      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
+      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得已由PR49 review補交；原始紀錄交接、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
     }
   ],
   "criticalProductFindings": [],
   "pending": [
-    "DC-05：其餘個人心得及影片一致性複核",
+    "DC-05：原始紀錄交接及影片一致性複核；A／B心得已補交",
     "DC-06：SpecKit影片交付核對；OpenSpec影片已有拍攝者人工確認",
     "tasks 9.5 / DC-03：完整Verify與Archive待交付補驗"
   ],

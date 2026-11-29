@@ -19,5 +19,25 @@
     "responsible": "第23組組長（SpecKit 小組）",
     "submitted": false
   },
-  "archivePerformed": false
+  "archivePerformed": false,
+  "memberBReflection": {
+    "file": "member-b-reflection.md",
+    "source": "https://github.com/Boyu00/classroom-buzzer-system-openspec/pull/49#pullrequestreview-6102118736",
+    "originalText": true
+  },
+  "sessionLogs": {
+    "required": "original session log ZIP; summaries are supplementary",
+    "memberA": {
+      "sessions": 30,
+      "archiveBytes": 84253597,
+      "packagedLocally": true,
+      "uploadedToRepository": false
+    },
+    "memberB": {
+      "reportedReadyBy": "Boyu00",
+      "reportedWillSendDirectlyToLeader": true,
+      "independentlyChecked": false
+    },
+    "leaderReceiptConfirmed": false
+  }
 }

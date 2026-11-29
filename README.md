@@ -164,7 +164,7 @@ openspec validate build-classroom-buzzer --strict
 ## 下一步
 
 1. 最終回歸紀錄PR47已合併、issue21已結案；review本次 [Verify追溯與Sync](docs/openspec-verification-20261127/README.md)。
-2. 交付資料：AI 對話整理已入庫（[A](docs/ai-conversation-member-a.md)、[B](docs/ai-conversation-member-b.md)）；個人心得各自完成；Demo 已由 A 完成，片長 4:32，見[交付紀錄](docs/delivery-20261129/README.md)；A 心得已附，其他人各自提供（#24）。
+2. 交付資料：AI 對話整理已入庫（[A](docs/ai-conversation-member-a.md)、[B](docs/ai-conversation-member-b.md)）；個人心得各自完成；Demo 已由 A 完成，片長 4:32，見[交付紀錄](docs/delivery-20261129/README.md)；A 心得已附，B 心得亦已補交，見交付紀錄（#24）。
 3. OpenSpec：主規格Sync已執行；Demo／交付補齊後重驗DC與tasks，再完成Archive及issue22結案，半成品不歸檔。
 4. 由 SpecKit 小組的第23組組長彙整兩組資料並提交表單（#25，期限 2026-11-30 00:00）；不以表單已提交作為開始 Verify 的前提。
 5. 本機變更不會自動上傳 GitHub：需依序 commit、push 分支、建立 PR，再由另一人 review 後合併 main；其他人的變更也需 fetch／pull 才會出現在本機。

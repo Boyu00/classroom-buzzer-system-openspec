@@ -86,4 +86,4 @@
 
 ## 2026-11-29 狀態補記（優先於上方歷史快照）
 
-[本次交付](../delivery-20261129/README.md)已提供 OpenSpec Demo 4:32、必要畫面拍攝者人工確認與 A 心得；task 9.4 補記完成。上方「Demo 未完成」為 11/27 歷史狀態，不再是目前狀態。DC-05／06 現為 partial，機器對照 traceability.json 已同步；B 心得、影片一致性複核及 SpecKit 影片待本輪核對。task 9.5、Archive、issue22 保持未完成。表單由第23組組長（SpecKit）統一提交，尚無繳交確認。
+[本次交付](../delivery-20261129/README.md)已提供 OpenSpec Demo 4:32、必要畫面拍攝者人工確認與 A 心得；task 9.4 補記完成。上方「Demo 未完成」為 11/27 歷史狀態，不再是目前狀態。DC-05／06 現為 partial，機器對照 traceability.json 已同步；B 心得已補；兩人原始紀錄交接、影片一致性複核及 SpecKit 影片待本輪核對。task 9.5、Archive、issue22 保持未完成。表單由第23組組長（SpecKit）統一提交，尚無繳交確認。

@@ -14,12 +14,15 @@ https://youtu.be/Ouq8Wz-ILIg
 2026-11-29 陳泓叡確認：影片有呈現老師、至少兩組學生、Google Sheets 匯入及原格寫回。
 證據層級：片長及展示內容由拍攝者回報；AI 尚未成功讀取影片內容，未獨立逐段核對。提交前請組長以可觀看此影片的帳號確認權限與播放正常。
 
-【AI 對話整理】
-member A：
+【AI 對話紀錄：必交原始 session log ZIP】
+表單明確規定「不是繳交對話連結」，請上傳原始 session log，壓縮檔命名 logs_openspec_group23.zip；摘要連結不能代替 ZIP。
+member A：Codex 的 %USERPROFILE%/.codex/sessions/ 中與本專案相關的原始紀錄已打包，30 份、約 80 MB，已提供本機下載檔給 A，由 A 傳給組長。內容未遮蔽、未修改，原檔保留；ZIP 不上傳本 repository。
+member B：Claude Code 的 %USERPROFILE%/.claude/projects/ 原始紀錄；Boyu00 在 PR49 review 表示已整理好，會直接交給組長，本輪沒有取得或核對其 ZIP。
+請組長確認 A、B 兩人的原始紀錄皆收齊後，彙整為表單要求的單一 logs_openspec_group23.zip（可分 member-a／member-b 子目錄），再上傳。A 目前的同名 ZIP 只有 A 的紀錄，不能當成兩人完整紀錄。
+補充閱讀：
 https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/ai-conversation-member-a.md
-member B：
 https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/ai-conversation-member-b.md
-以上為節錄與摘要，非完整逐字稿；若表單另要求原始紀錄，請依表單實際欄位另外附上。
+以上僅為摘要，非表單要求的原始 session log。
 
 【分工表】
 https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/collaboration.md
@@ -31,7 +34,7 @@ member B（Boyu00）：Google Sheets 授權與匯入、題目映射、教師頁�
 member A 已提供：112502511_陳泓叡_軟體工程_期末專題_心得.pdf
 Repository 附件：docs/delivery-20261129/112502511_陳泓叡_軟體工程_期末專題_心得.pdf
 請將 PDF 本身傳給組長，或提供組長有權限讀取的雲端連結。本機路徑不可當成表單的可存取連結。
-member B 及 SpecKit 組員的個人心得由各人提供；目前沒有在這份交接中確認為已收到。
+member B：Boyu00 已於 PR49 review 提供原文，收錄 docs/delivery-20261129/member-b-reflection.md；請組長依表單可接受格式附上。SpecKit 組員心得由各人提供，本輪未核對。
 
 【驗證紀錄】
 最終回歸報告：
@@ -43,10 +46,10 @@ https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/eviden
 
 【交接與尚待確認】
 1. 表單由第23組組長（SpecKit 小組）統一提交；OpenSpec 小組提供上述資料並提醒組長繳交。
-2. 請組長補上 SpecKit repository、SpecKit Demo、該組 AI 紀錄與分工，以及所有組員各自的心得等表單所需資料。
+2. 請組長補上 SpecKit repository、SpecKit Demo、該組 AI 紀錄與分工，以及所有組員各自的心得等表單所需資料；AI 欄位務必上傳原始 session log ZIP。
 3. 本專案現行 spec.md 列示期限為 2026-11-30 00:00，即 11/29 結束前；若有後續公告，請以助教最新公告核對。
 4. 提交後請保留表單成功確認畫面／回條並回報；目前不能標示已繳交。
 5. 本份隨交付 PR 上傳，尚未代為傳訊給組長。README 與分工已補上本次交付進度；完整 Verify／Archive 與 issue #22 結案亦未由這份交接自動完成。
 
 【可直接傳給組長的短訊】
-組長好，OpenSpec 組 Demo 已錄製剪輯完成，片長 4:32，連結：https://youtu.be/Ouq8Wz-ILIg 。影片有老師＋至少兩組學生、Sheets 匯入及原格寫回。陳泓叡的心得也已完成，PDF 另附；GitHub、AI 對話摘要及分工連結整理在本交接文件。請你彙整兩小組資料，核對助教表單後統一提交，完成後再提供提交確認給我們。謝謝！
+組長好，AI 對話紀錄必須交原始 session log ZIP，不能只交摘要連結。A 的 Codex 原始紀錄已打包，B 表示 Claude Code 原始紀錄已整理好並會直接給你；請收齊兩人的檔案後彙整成 logs_openspec_group23.zip 上傳。A、B 的心得均已提供。OpenSpec 組 Demo 已錄製剪輯完成，片長 4:32，連結：https://youtu.be/Ouq8Wz-ILIg 。影片有老師＋至少兩組學生、Sheets 匯入及原格寫回。陳泓叡的心得也已完成，PDF 另附；GitHub、AI 對話摘要及分工連結整理在本交接文件。請你彙整兩小組資料，核對助教表單後統一提交，完成後再提供提交確認給我們。謝謝！
