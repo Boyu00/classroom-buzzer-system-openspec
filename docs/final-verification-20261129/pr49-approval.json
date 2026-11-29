@@ -1,0 +1,20 @@
+{
+  "pr": {
+    "state": "closed",
+    "merged": true,
+    "head": "050bfc22f4f3be6020889633b3ea16923e5b9d3d",
+    "base": "1c042b2693613a861ea26a38111a1b6fc33647ee",
+    "mergeable": null,
+    "mergeableState": "unknown",
+    "draft": false
+  },
+  "approval": [
+    {
+      "author": "Boyu00",
+      "state": "APPROVED",
+      "body": "已依 review 修正：form-handoff 改為必交原始 session log ZIP、B 心得原文收錄無誤。Demo 影片已實際播放確認，老師、至少兩組學生、Sheets 匯入與原格寫回皆有呈現。",
+      "commit": "050bfc22f4f3be6020889633b3ea16923e5b9d3d",
+      "url": "https://github.com/Boyu00/classroom-buzzer-system-openspec/pull/49#pullrequestreview-6102186601"
+    }
+  ]
+}

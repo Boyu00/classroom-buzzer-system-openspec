@@ -406,20 +406,21 @@
       "status": "supported",
       "description": "五能力可追溯規劃、實作與驗收",
       "evidence": [
-        "openspec/changes/build-classroom-buzzer/design.md",
-        "openspec/changes/build-classroom-buzzer/tasks.md",
+        "openspec/changes/archive/2026-11-29-build-classroom-buzzer/design.md",
+        "openspec/changes/archive/2026-11-29-build-classroom-buzzer/tasks.md",
         "docs/verification.md"
       ],
       "note": "五能力主規格同步29需求／36情境，原change保留。"
     },
     {
       "id": "DC-03",
-      "status": "pending",
+      "status": "supported",
       "description": "完整OpenSpec流程，先完整驗證再封存",
       "evidence": [
-        "docs/openspec-verification-20261127/spec-sync.json"
+        "docs/openspec-verification-20261127/spec-sync.json",
+        "docs/final-verification-20261129/README.md"
       ],
-      "note": "Explore／Propose／Apply及產品Verify已有證據，Sync完成；完整交付Verify及Archive尚未完成。"
+      "note": "完整Verify後歸檔於2026-11-29-build-classroom-buzzer；見本輪實際Archive檢查，分支待review合併。"
     },
     {
       "id": "DC-04",
@@ -433,31 +434,32 @@
     },
     {
       "id": "DC-05",
-      "status": "partial",
+      "status": "supported",
       "description": "AI紀錄、分工、檢查與規格／程式／Demo一致",
       "evidence": [
         "docs/ai-conversation-member-a.md",
         "docs/ai-conversation-member-b.md",
         "docs/final-regression-20261127/README.md",
-        "docs/delivery-20261129/README.md"
+        "docs/delivery-20261129/README.md",
+        "docs/final-verification-20261129/README.md"
       ],
-      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得已由PR49 review補交；原始紀錄交接、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
+      "note": "A/B心得、摘要及review齊全；原始logs依作者回報備妥，使用者確認OpenSpec填表資料已交SpecKit組長。未宣稱AI逐檔核對組長收件或表單已提交。"
     },
     {
       "id": "DC-06",
-      "status": "partial",
+      "status": "supported",
       "description": "兩小組各一部≤5分鐘YouTube Demo",
       "evidence": [
-        "docs/delivery-20261129/README.md"
+        "docs/delivery-20261129/README.md",
+        "docs/final-verification-20261129/README.md"
       ],
-      "note": "2026-11-29補交OpenSpec Demo 4:32及A心得；必要畫面由拍攝者明確確認，AI未獨立觀看。B心得已由PR49 review補交；原始紀錄交接、影片一致性複核及SpecKit影片尚待本輪核對，不能整項標完成。"
+      "note": "OpenSpec4:32經A回報及Boyu00實際播放核准；SpecKit4:01由使用者明確確認必要畫面。AI未獨立觀看。"
     }
   ],
   "criticalProductFindings": [],
-  "pending": [
-    "DC-05：原始紀錄交接及影片一致性複核；A／B心得已補交",
-    "DC-06：SpecKit影片交付核對；OpenSpec影片已有拍攝者人工確認",
-    "tasks 9.5 / DC-03：完整Verify與Archive待交付補驗"
-  ],
-  "archivePerformed": false
+  "pending": [],
+  "archivePerformed": true,
+  "lastVerified": "2026-11-29",
+  "verificationBaseline": "b73d8a6443c829a8ca38229ed03d38ef55643405",
+  "formSubmissionPending": true
 }

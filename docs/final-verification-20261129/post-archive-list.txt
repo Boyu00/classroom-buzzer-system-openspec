@@ -1,0 +1,7 @@
+{
+  "changes": [],
+  "root": {
+    "path": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129",
+    "source": "nearest"
+  }
+}

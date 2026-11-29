@@ -53,3 +53,6 @@ https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/eviden
 
 【可直接傳給組長的短訊】
 組長好，AI 對話紀錄必須交原始 session log ZIP，不能只交摘要連結。A 的 Codex 原始紀錄已打包，B 表示 Claude Code 原始紀錄已整理好並會直接給你；請收齊兩人的檔案後彙整成 logs_openspec_group23.zip 上傳。A、B 的心得均已提供。OpenSpec 組 Demo 已錄製剪輯完成，片長 4:32，連結：https://youtu.be/Ouq8Wz-ILIg 。影片有老師＋至少兩組學生、Sheets 匯入及原格寫回。陳泓叡的心得也已完成，PDF 另附；GitHub、AI 對話摘要及分工連結整理在本交接文件。請你彙整兩小組資料，核對助教表單後統一提交，完成後再提供提交確認給我們。謝謝！
+
+【2026-11-29 最終交接更新】
+使用者確認 OpenSpec 填表內容與資料已交 SpecKit 組長。PR49 已核准合併，Boyu00 已實際播放確認本組影片。SpecKit 影片：https://www.youtube.com/watch?v=G2GbGRtLTDc ，4:01；使用者已確認必要畫面都有呈現。組長負責統一提交，尚待成功回條；前文「尚未核對 SpecKit 影片」等為先前歷史狀態。

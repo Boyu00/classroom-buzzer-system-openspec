@@ -1,0 +1,16 @@
+{
+  "archivedTo": "openspec/changes/archive/2026-11-29-build-classroom-buzzer",
+  "tasksComplete": 48,
+  "relativeLinksChecked": 230,
+  "brokenLinks": [],
+  "metadataPreserved": true,
+  "activeChangeAbsent": true,
+  "specsAlreadySyncedBeforeArchive": true,
+  "archiveCommand": "openspec archive build-classroom-buzzer --skip-specs --yes --json",
+  "skipSpecsReason": "all five main specs already identical to deltas; no merge to apply",
+  "linksUpdated": [
+    "README.md",
+    "docs\\github-first-upload.md",
+    "docs\\openspec-verification-20261127\\README.md"
+  ]
+}

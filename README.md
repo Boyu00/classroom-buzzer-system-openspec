@@ -2,12 +2,12 @@
 
 以 Google Sheets Guided Notes 為題目來源的課堂搶答系統，支援老師、學生組別、單題／題組、速度／公平模式、線上原格寫回及 CSV。
 
-**目前狀態：** PR #43、#45、#46、#47 已合併，issue21 已結案；v1.3 準備中退出及可讀 CSV unit_id 已實作並有人工紀錄。固定 main `7c3a9b9` 的 [最終回歸](docs/final-regression-20261127/README.md) 全部通過：222 項完整測試與 91 項瀏覽器檢查，tasks 9.2 已完成。本次新增 [FR／AC／DC追溯及主規格Sync](docs/openspec-verification-20261127/README.md) 供 review，[Demo 4:32、A 心得及組長填表資料](docs/delivery-20261129/README.md)已補交（必要畫面由拍攝者確認）；完整交付 Verify／Archive 仍待其餘交付補驗。
+**目前狀態：** PR49 已核准合併；兩人心得與兩組 Demo（OpenSpec 4:32、SpecKit 4:01）已有交付核對。產品程式自最終回歸後未變，原有 222 項完整測試及 91 項瀏覽器檢查證據保留。[最終 Verify／Archive](docs/final-verification-20261129/README.md)已在本收尾分支完成，待另一人 review 合併後結案 #22。OpenSpec 資料已由使用者交給 SpecKit 組長，表單成功提交仍由 #25 追蹤。
 
 - [完整產品規格](spec.md)：原第一版產品需求加上已確認的跨組對齊規則，現行 v1.3，開發方法採 OpenSpec。
-- [提案](openspec/changes/build-classroom-buzzer/proposal.md)：目的與能力範圍。
-- [設計與 A／B 介面](openspec/changes/build-classroom-buzzer/design.md)：模型、API、交易與整合設計。
-- [實作任務](openspec/changes/build-classroom-buzzer/tasks.md)：對應既有 issues，僅通過驗證者勾選。
+- [提案](openspec/changes/archive/2026-11-29-build-classroom-buzzer/proposal.md)：目的與能力範圍。
+- [設計與 A／B 介面](openspec/changes/archive/2026-11-29-build-classroom-buzzer/design.md)：模型、API、交易與整合設計。
+- [實作任務](openspec/changes/archive/2026-11-29-build-classroom-buzzer/tasks.md)：對應既有 issues，僅通過驗證者勾選。
 - [分工與交接](docs/collaboration.md)、[驗收紀錄](docs/verification.md)。
 - [身分與活動 API](docs/access-api.md)：登入、加入、權限、已確認的規則及 #6 整合邊界。
 - [受理與結果 API](docs/submission-results-api.md)：不可覆寫受理、題組、隱私、排名與 B 共用結果格式。
@@ -140,16 +140,16 @@ Migration 可重跑；已套用版本會核對 checksum，不可直接修改舊 
 
 ## OpenSpec 流程
 
-本組採一個完整 change `build-classroom-buzzer`：Explore → Propose → 分階段 Apply → Verify → Sync → Archive。提案與實作已分階段 review，最終版本回歸與完整 Verify 尚未完成。五項能力已同步至 `openspec/specs/` 主規格，原change規劃仍保留供追溯；Demo與交付未完成，尚未Archive。主規格入口：[活動](openspec/specs/activity-sessions/spec.md)、[匯入](openspec/specs/sheets-import/spec.md)、[受理](openspec/specs/answer-submission/spec.md)、[排名](openspec/specs/result-ranking/spec.md)、[匯出](openspec/specs/result-export/spec.md)。
+本組採一個完整 change `build-classroom-buzzer`：Explore → Propose → 分階段 Apply → Verify → Sync → Archive。最終回歸與交付 Verify 已有證據，48/48 任務完成；change 已在本收尾分支歸檔到 `openspec/changes/archive/2026-11-29-build-classroom-buzzer/`，待 review 合併。五項能力已同步至 `openspec/specs/`，完整原 change 產物保留供追溯。主規格入口：[活動](openspec/specs/activity-sessions/spec.md)、[匯入](openspec/specs/sheets-import/spec.md)、[受理](openspec/specs/answer-submission/spec.md)、[排名](openspec/specs/result-ranking/spec.md)、[匯出](openspec/specs/result-export/spec.md)。
 
 已安裝 OpenSpec 的環境可檢查：
 
 ```powershell
-openspec status --change build-classroom-buzzer
-openspec validate build-classroom-buzzer --strict
+openspec list --json
+openspec validate --specs --strict
 ```
 
-以上僅檢查規劃狀態與規格格式，不會證明產品能運作。同步與歸檔等完整驗證後才執行。
+歸檔後 active change 清單為空；上述指令檢查主規格格式，不代替產品驗收。完整驗證、同步比對與實際歸檔結果見收尾報告。
 
 ## 兩人分工
 
@@ -163,8 +163,7 @@ openspec validate build-classroom-buzzer --strict
 
 ## 下一步
 
-1. 最終回歸紀錄PR47已合併、issue21已結案；review本次 [Verify追溯與Sync](docs/openspec-verification-20261127/README.md)。
-2. 交付資料：AI 對話整理已入庫（[A](docs/ai-conversation-member-a.md)、[B](docs/ai-conversation-member-b.md)）；個人心得各自完成；Demo 已由 A 完成，片長 4:32，見[交付紀錄](docs/delivery-20261129/README.md)；A 心得已附，B 心得亦已補交，見交付紀錄（#24）。
-3. OpenSpec：主規格Sync已執行；Demo／交付補齊後重驗DC與tasks，再完成Archive及issue22結案，半成品不歸檔。
-4. 由 SpecKit 小組的第23組組長彙整兩組資料並提交表單（#25，期限 2026-11-30 00:00）；不以表單已提交作為開始 Verify 的前提。
-5. 本機變更不會自動上傳 GitHub：需依序 commit、push 分支、建立 PR，再由另一人 review 後合併 main；其他人的變更也需 fetch／pull 才會出現在本機。
+1. review 本次 [最終 Verify／Archive](docs/final-verification-20261129/README.md)；合併後結案 #22。#23／24 以已合併 PR49 及正式核准為完成依據。
+2. OpenSpec 填表資料已交 SpecKit 組長，由組長收齊兩組資料後提交助教表單；AI 紀錄必須是原始 session log ZIP，摘要連結只作補充。等待成功回條才關 #25。
+3. 交付附件、影片與[填表交接](docs/delivery-20261129/form-handoff.txt)已保留。原始紀錄 ZIP 僅供表單交付，未放進 GitHub。
+4. 本機變更仍須 commit、push、PR review 合併才會進入 main。
