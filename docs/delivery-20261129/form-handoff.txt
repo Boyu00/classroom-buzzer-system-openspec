@@ -1,0 +1,52 @@
+第23組｜OpenSpec 小組｜交給組長的表單填寫資料
+整理日期：2026-11-29（臺灣時間）
+
+【系統簡述（可直接貼入表單）】
+本組以 OpenSpec 規格驅動流程開發課堂搶答系統，使用 Node.js、Express、SQLite 與原生網頁介面。教師可從 Google Sheets 匯入單題及題組、建立與控制活動，學生以加入碼和組名加入並送出答案。系統支援速度模式、公平模式、即時監看、活動結束後固定排名、將勝出答案寫回 Google Sheets 原格，以及 CSV 匯出。學生可在準備中退出組別並重新加入；題組須完整送出，已受理答案不可覆寫。OpenSpec 與 SpecKit 小組依共同產品規格及跨組討論進行功能對齊。
+
+【GitHub】
+https://github.com/Boyu00/classroom-buzzer-system-openspec
+
+【OpenSpec Demo】
+https://youtu.be/Ouq8Wz-ILIg
+片長：4 分 32 秒（272 秒，小於 5 分鐘）。
+拍攝／剪輯：member A 陳泓叡。
+2026-11-29 陳泓叡確認：影片有呈現老師、至少兩組學生、Google Sheets 匯入及原格寫回。
+證據層級：片長及展示內容由拍攝者回報；AI 尚未成功讀取影片內容，未獨立逐段核對。提交前請組長以可觀看此影片的帳號確認權限與播放正常。
+
+【AI 對話整理】
+member A：
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/ai-conversation-member-a.md
+member B：
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/ai-conversation-member-b.md
+以上為節錄與摘要，非完整逐字稿；若表單另要求原始紀錄，請依表單實際欄位另外附上。
+
+【分工表】
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/collaboration.md
+member A（陳泓叡／a0972776282-tech）：專案骨架、教師驗證、活動管理、答案受理、即時同步、隱私、題組送出、公平排名、學生頁、退出組別及 CSV unit_id 對齊、人工驗收與最終回歸、Demo 錄製剪輯。
+member B（Boyu00）：Google Sheets 授權與匯入、題目映射、教師頁、結果頁、原格寫回與恢復、CSV 匯出。
+共同：規劃、跨組對齊、互相 review、整合驗收及文件。
+
+【個人心得附件】
+member A 已提供：112502511_陳泓叡_軟體工程_期末專題_心得.pdf
+Repository 附件：docs/delivery-20261129/112502511_陳泓叡_軟體工程_期末專題_心得.pdf
+請將 PDF 本身傳給組長，或提供組長有權限讀取的雲端連結。本機路徑不可當成表單的可存取連結。
+member B 及 SpecKit 組員的個人心得由各人提供；目前沒有在這份交接中確認為已收到。
+
+【驗證紀錄】
+最終回歸報告：
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/final-regression-20261127/README.md
+人工驗收與原始證據：
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/acceptance-checklist.md
+https://github.com/Boyu00/classroom-buzzer-system-openspec/blob/main/docs/evidence/member-a/README.md
+既有最終回歸紀錄：完整測試 222/222；瀏覽器教師 58/58、結果 20/20、退出 13/13。此處引用既有報告，沒有在今天重新執行測試。
+
+【交接與尚待確認】
+1. 表單由第23組組長（SpecKit 小組）統一提交；OpenSpec 小組提供上述資料並提醒組長繳交。
+2. 請組長補上 SpecKit repository、SpecKit Demo、該組 AI 紀錄與分工，以及所有組員各自的心得等表單所需資料。
+3. 本專案現行 spec.md 列示期限為 2026-11-30 00:00，即 11/29 結束前；若有後續公告，請以助教最新公告核對。
+4. 提交後請保留表單成功確認畫面／回條並回報；目前不能標示已繳交。
+5. 本份隨交付 PR 上傳，尚未代為傳訊給組長。README 與分工已補上本次交付進度；完整 Verify／Archive 與 issue #22 結案亦未由這份交接自動完成。
+
+【可直接傳給組長的短訊】
+組長好，OpenSpec 組 Demo 已錄製剪輯完成，片長 4:32，連結：https://youtu.be/Ouq8Wz-ILIg 。影片有老師＋至少兩組學生、Sheets 匯入及原格寫回。陳泓叡的心得也已完成，PDF 另附；GitHub、AI 對話摘要及分工連結整理在本交接文件。請你彙整兩小組資料，核對助教表單後統一提交，完成後再提供提交確認給我們。謝謝！

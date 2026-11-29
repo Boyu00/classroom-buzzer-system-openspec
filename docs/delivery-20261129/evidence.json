@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "demo": {
+    "url": "https://youtu.be/Ouq8Wz-ILIg",
+    "durationSeconds": 272,
+    "confirmedBy": "member A 陳泓叡",
+    "method": "user-confirmed-manual",
+    "teacherAndAtLeastTwoStudentGroups": true,
+    "sheetsImportAndOriginalCellWriteback": true,
+    "independentlyViewedByAI": false
+  },
+  "reflection": {
+    "file": "112502511_陳泓叡_軟體工程_期末專題_心得.pdf",
+    "sha256": "39d79ed20416b1df88129546ed3890b1d919df0a65ae022d68b3c8a28a75faab",
+    "pages": 1,
+    "originalUnmodified": true
+  },
+  "form": {
+    "responsible": "第23組組長（SpecKit 小組）",
+    "submitted": false
+  },
+  "archivePerformed": false
+}

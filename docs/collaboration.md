@@ -4,8 +4,8 @@
 
 | 角色 | GitHub 帳號 | Issues | 現況 |
 | --- | --- | --- | --- |
-| member A | a0972776282-tech | #3～#12；追加 #46 | 原任務全部已合併（PR #27、#28、#29、#31、#34，各經 Boyu00 正式 Approve）；#46 準備中退出／CSV 對齊、#47 最終回歸皆經 B 正式核准並合併；Demo 待 A 拍攝 |
-| member B | Boyu00 | #13～#19 | #13～#17、#19 已合併（PR #30、#32、#33、#35、#36、#37、#38，各經 A review）；#18 教師頁寫回面板（PR #40）已合併；寫回已在真實 Sheets 驗證；AC-01～AC-24 人工驗收已執行（見驗收清單），Demo 未完成 |
+| member A | a0972776282-tech | #3～#12；追加 #46 | 原任務全部已合併（PR #27、#28、#29、#31、#34，各經 Boyu00 正式 Approve）；#46 準備中退出／CSV 對齊、#47 最終回歸皆經 B 正式核准並合併；Demo 已由 A 完成（4:32），見[交付紀錄](delivery-20261129/README.md) |
+| member B | Boyu00 | #13～#19 | #13～#17、#19 已合併（PR #30、#32、#33、#35、#36、#37、#38，各經 A review）；#18 教師頁寫回面板（PR #40）已合併；寫回已在真實 Sheets 驗證；AC-01～AC-24 人工驗收已執行（見驗收清單），Demo 已由 A 完成，必要畫面由拍攝者確認 |
 | 共同 | 兩人 | #1～#2、#20～#25 | #20 整合驗證（PR #39）已合併；#21 隨 #47 紀錄合併已結案；#2 討論、#23 README／分工與 AI 摘要已有已合併來源，本次補記 tasks 1.2／9.3；#22 追溯／Sync 在本次分支供 review，Archive、#24 Demo、#25 繳交仍未完成 |
 
 ## 既有 issues 與責任
@@ -121,3 +121,16 @@ PR43／45／46 已透過 PR46 merge commit 合併到 main 7c3a9b9。A 依使用�
 PR47已合併main bd498d1、issue21已結案。A依使用者要求整理 [FR／AC／DC追溯與主規格同步](openspec-verification-20261127/README.md)，task1.2與9.3依已合併文件及實際GitHub來源補記完成。DC-01以A的PR34／B的PR30及另一人的review核對；PR35為留言型review，不誤標正式核准。
 
 使用者明確回覆Demo尚未完成，所以本輪只完成產品證據核對與五能力Sync，change維持active、task9.4／9.5未勾，issue22保持開啟。A仍負責Demo，每位各自補方法心得；B可先review主規格與追溯矩陣，影片及DC完整後再接Archive。
+
+## 2026-11-29 Demo 與個人心得補交
+
+見 [交付紀錄](delivery-20261129/README.md)。
+
+- [OpenSpec Demo](https://youtu.be/Ouq8Wz-ILIg)：4:32（272 秒）。
+- member A 陳泓叡已完成錄製與剪輯，並於 2026-11-29 明確確認影片包含老師、至少兩組學生、Google Sheets 匯入與原格寫回。
+- 這是拍攝者的人工確認；AI 網頁工具未能讀取 YouTube，未獨立觀看、核對逐段時間點或測試觀眾權限。請 reviewer 播放確認。
+- [member A 個人心得](delivery-20261129/112502511_陳泓叡_軟體工程_期末專題_心得.pdf)：原始 PDF，1 頁，已實際渲染確認中文可正常閱讀，未改寫作者心得。
+- [給組長的表單填寫資料](delivery-20261129/form-handoff.txt)：系統簡述、repository、Demo、AI 摘要與分工連結。
+
+
+表單由 SpecKit 小組的第23組組長統一繳交，本組提供資料與提醒；未收到提交確認。其他人心得及 SpecKit Demo 尚待本輪核對，task 9.5 與 Archive 不提前完成。
