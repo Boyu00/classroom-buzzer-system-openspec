@@ -22,7 +22,7 @@
     "handoffConfirmedByUser": true,
     "confirmationEvidence": "docs/submission-20261129/evidence.json"
   },
-  "archivePerformed": false,
+  "archivePerformed": true,
   "memberBReflection": {
     "file": "member-b-reflection.md",
     "source": "https://github.com/Boyu00/classroom-buzzer-system-openspec/pull/49#pullrequestreview-6102118736",
