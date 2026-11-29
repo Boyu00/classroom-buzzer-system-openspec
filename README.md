@@ -2,7 +2,7 @@
 
 以 Google Sheets Guided Notes 為題目來源的課堂搶答系統，支援老師、學生組別、單題／題組、速度／公平模式、線上原格寫回及 CSV。
 
-**目前狀態：** PR #43、#45、#46、#47 已合併，issue21 已結案；v1.3 準備中退出及可讀 CSV unit_id 已實作並有人工紀錄。固定 main `7c3a9b9` 的 [最終回歸](docs/final-regression-20261127/README.md) 全部通過：222 項完整測試與 91 項瀏覽器檢查，tasks 9.2 已完成。本次新增 [FR／AC／DC追溯及主規格Sync](docs/openspec-verification-20261127/README.md) 供 review，[Demo 4:32、A 心得及組長填表資料](docs/delivery-20261129/README.md)已補交（必要畫面由拍攝者確認）；完整交付 Verify／Archive 仍待其餘交付補驗。
+**目前狀態：** PR #43、#45～#49 已合併，issue21 已結案；v1.3 準備中退出及可讀 CSV unit_id 已實作並有人工紀錄。固定 main `7c3a9b9` 的 [最終回歸](docs/final-regression-20261127/README.md) 全部通過：222 項完整測試與 91 項瀏覽器檢查，tasks 9.2 已完成。[FR／AC／DC追溯及主規格Sync](docs/openspec-verification-20261127/README.md) 已隨 PR #48 合併；[Demo 4:32、A／B 心得及組長填表資料](docs/delivery-20261129/README.md)已隨 PR #49 合併，影片必要畫面經拍攝者 A 確認並由 B 播放複核。完整交付 Verify／Archive 仍待表單提交及 SpecKit 交付核對。
 
 - [完整產品規格](spec.md)：原第一版產品需求加上已確認的跨組對齊規則，現行 v1.3，開發方法採 OpenSpec。
 - [提案](openspec/changes/build-classroom-buzzer/proposal.md)：目的與能力範圍。
@@ -163,7 +163,7 @@ openspec validate build-classroom-buzzer --strict
 
 ## 下一步
 
-1. 最終回歸紀錄PR47已合併、issue21已結案；review本次 [Verify追溯與Sync](docs/openspec-verification-20261127/README.md)。
+1. 最終回歸紀錄PR47已合併、issue21已結案；[Verify追溯與Sync](docs/openspec-verification-20261127/README.md) 已隨 PR #48 合併。
 2. 交付資料：AI 對話整理已入庫（[A](docs/ai-conversation-member-a.md)、[B](docs/ai-conversation-member-b.md)）；個人心得各自完成；Demo 已由 A 完成，片長 4:32，見[交付紀錄](docs/delivery-20261129/README.md)；A 心得已附，B 心得亦已補交，見交付紀錄（#24）。
 3. OpenSpec：主規格Sync已執行；Demo／交付補齊後重驗DC與tasks，再完成Archive及issue22結案，半成品不歸檔。
 4. 由 SpecKit 小組的第23組組長彙整兩組資料並提交表單（#25，期限 2026-11-30 00:00）；不以表單已提交作為開始 Verify 的前提。

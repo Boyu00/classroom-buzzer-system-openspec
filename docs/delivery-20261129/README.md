@@ -23,3 +23,7 @@ tasks 9.4 依影片連結、片長與拍攝者對必要畫面的明確人工回�
 ## PR49 review 修正
 
 依 Boyu00 review，已補入 [member B 原文心得](member-b-reflection.md)。表單 AI 欄位必交原始 session log ZIP，A／B GitHub 摘要只供補充，不可代替。A 的 30 份 Codex 紀錄已在本機打包（約 80 MB），只含 A；B 表示 Claude Code 紀錄已整理好、會直接交組長。組長需收齊兩人紀錄並彙整單一 `logs_openspec_group23.zip` 後填表，尚未確認收到／提交。原始 ZIP 未納入 GitHub。影片由 B 另行播放確認，尚未把 review 的預定動作標為已完成。
+
+## PR49 合併後補記
+
+B 已實際播放 Demo，確認老師、至少兩組學生、Google Sheets 匯入與原格寫回皆有呈現，並於 PR #49 Approve 後合併。表單提交、原始紀錄 ZIP 收件與 SpecKit 交付仍待組長確認。
