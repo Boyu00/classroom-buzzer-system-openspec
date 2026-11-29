@@ -1,0 +1,108 @@
+{
+  "changeName": "build-classroom-buzzer",
+  "schemaName": "spec-driven",
+  "planningHome": {
+    "kind": "repo",
+    "root": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129",
+    "changesDir": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes",
+    "defaultSchema": "spec-driven"
+  },
+  "changeRoot": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer",
+  "artifactPaths": {
+    "proposal": {
+      "outputPath": "proposal.md",
+      "resolvedOutputPath": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\proposal.md",
+      "existingOutputPaths": [
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\proposal.md"
+      ]
+    },
+    "specs": {
+      "outputPath": "specs/**/*.md",
+      "resolvedOutputPath": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\**\\*.md",
+      "existingOutputPaths": [
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\activity-sessions\\spec.md",
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\answer-submission\\spec.md",
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\result-export\\spec.md",
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\result-ranking\\spec.md",
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\specs\\sheets-import\\spec.md"
+      ]
+    },
+    "design": {
+      "outputPath": "design.md",
+      "resolvedOutputPath": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\design.md",
+      "existingOutputPaths": [
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\design.md"
+      ]
+    },
+    "tasks": {
+      "outputPath": "tasks.md",
+      "resolvedOutputPath": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\tasks.md",
+      "existingOutputPaths": [
+        "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129\\openspec\\changes\\build-classroom-buzzer\\tasks.md"
+      ]
+    }
+  },
+  "isPlanningComplete": true,
+  "isComplete": true,
+  "applyRequires": [
+    "tasks"
+  ],
+  "nextSteps": [
+    "All planning artifacts are complete. Run openspec instructions apply --change \"build-classroom-buzzer\" --json to inspect implementation progress."
+  ],
+  "actionContext": {
+    "mode": "repo-local",
+    "sourceOfTruth": "repo",
+    "planningArtifacts": [
+      "proposal",
+      "specs",
+      "design",
+      "tasks"
+    ],
+    "linkedContext": [],
+    "allowedEditRoots": [
+      "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129"
+    ],
+    "requiresAffectedAreaSelection": false,
+    "constraints": [
+      "Repo-local change artifacts and implementation edits are scoped to this project."
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "proposal",
+      "outputPath": "proposal.md",
+      "status": "done",
+      "requires": []
+    },
+    {
+      "id": "specs",
+      "outputPath": "specs/**/*.md",
+      "status": "done",
+      "requires": [
+        "proposal"
+      ]
+    },
+    {
+      "id": "design",
+      "outputPath": "design.md",
+      "status": "done",
+      "requires": [
+        "proposal"
+      ]
+    },
+    {
+      "id": "tasks",
+      "outputPath": "tasks.md",
+      "status": "done",
+      "requires": [
+        "specs",
+        "design"
+      ]
+    }
+  ],
+  "root": {
+    "path": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129",
+    "source": "nearest"
+  }
+}

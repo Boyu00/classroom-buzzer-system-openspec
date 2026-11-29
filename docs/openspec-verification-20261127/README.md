@@ -63,7 +63,7 @@
 | 項目 | 狀態 | 判定與限制 | 證據 |
 | --- | --- | --- | --- |
 | DC-01 | supported | 每人已合併PR及對另一人的實質review；API核對A的PR34／B的PR30及相對審閱者；不把PR35留言誤稱正式review。 | [docs/collaboration.md](../../docs/collaboration.md)、[docs/openspec-verification-20261127/collaboration-checks.json](../../docs/openspec-verification-20261127/collaboration-checks.json) |
-| DC-02 | supported | 五能力可追溯規劃、實作與驗收；五能力主規格同步29需求／36情境，原change保留。 | [openspec/changes/build-classroom-buzzer/design.md](../../openspec/changes/build-classroom-buzzer/design.md)、[openspec/changes/build-classroom-buzzer/tasks.md](../../openspec/changes/build-classroom-buzzer/tasks.md)、[docs/verification.md](../../docs/verification.md) |
+| DC-02 | supported | 五能力可追溯規劃、實作與驗收；五能力主規格同步29需求／36情境，原change保留。 | [openspec/changes/archive/2026-11-29-build-classroom-buzzer/design.md](../../openspec/changes/archive/2026-11-29-build-classroom-buzzer/design.md)、[openspec/changes/archive/2026-11-29-build-classroom-buzzer/tasks.md](../../openspec/changes/archive/2026-11-29-build-classroom-buzzer/tasks.md)、[docs/verification.md](../../docs/verification.md) |
 | DC-03 | pending | 完整OpenSpec流程，先完整驗證再封存；Explore／Propose／Apply及產品Verify已有證據，Sync完成；完整交付Verify及Archive尚未完成。 | [docs/openspec-verification-20261127/spec-sync.json](../../docs/openspec-verification-20261127/spec-sync.json) |
 | DC-04 | supported-contract | 實際跨組產品規格決議與更新；已核對SpecKit issue32原始同意及本組決議；不宣稱重跑另一組系統或驗證其所有實作。 | [docs/collaboration.md](../../docs/collaboration.md)、[docs/openspec-verification-20261127/collaboration-checks.json](../../docs/openspec-verification-20261127/collaboration-checks.json) |
 | DC-05 | partial | AI紀錄、分工、檢查與規格／程式／Demo一致；兩份摘要與實際測試／文件已查；摘要非逐字稿，Demo與個人方法心得交付尚待完成，不能把DC-05整項標完成。 | [docs/ai-conversation-member-a.md](../../docs/ai-conversation-member-a.md)、[docs/ai-conversation-member-b.md](../../docs/ai-conversation-member-b.md)、[docs/final-regression-20261127/README.md](../../docs/final-regression-20261127/README.md) |
@@ -87,3 +87,7 @@
 ## 2026-11-29 狀態補記（優先於上方歷史快照）
 
 [本次交付](../delivery-20261129/README.md)已提供 OpenSpec Demo 4:32、必要畫面拍攝者人工確認與 A 心得；task 9.4 補記完成。上方「Demo 未完成」為 11/27 歷史狀態，不再是目前狀態。DC-05／06 現為 partial，機器對照 traceability.json 已同步；B 心得已補；兩人原始紀錄交接、影片一致性複核及 SpecKit 影片待本輪核對。task 9.5、Archive、issue22 保持未完成。表單由第23組組長（SpecKit）統一提交，尚無繳交確認。
+
+## 2026-11-29 最終狀態（優先於上方歷史紀錄）
+
+PR49 已由 Boyu00 核准並合併，且實際播放確認 OpenSpec Demo。使用者提供 SpecKit Demo 4:01 並明確確認必要畫面；兩人心得齊全，OpenSpec 填表內容及資料已交 SpecKit 組長。最終 Verify 與 Archive 見 [收尾報告](../final-verification-20261129/README.md)。本輪歸檔成果仍待 PR review 合併；表單未有成功確認，#25 保持開啟。上方未完成描述為各輪歷史狀態，不能當成目前狀態。

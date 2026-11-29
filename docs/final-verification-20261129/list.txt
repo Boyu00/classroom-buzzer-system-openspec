@@ -1,0 +1,15 @@
+{
+  "changes": [
+    {
+      "name": "build-classroom-buzzer",
+      "completedTasks": 47,
+      "totalTasks": 48,
+      "lastModified": "2026-11-29T09:05:50.385Z",
+      "status": "in-progress"
+    }
+  ],
+  "root": {
+    "path": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129",
+    "source": "nearest"
+  }
+}

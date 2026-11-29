@@ -1,0 +1,8 @@
+{
+  "changeName": "build-classroom-buzzer",
+  "context": "Language: zh-TW\nAll artifacts must be written in zh-TW.\nKeep OpenSpec structural headings and SHALL/MUST keywords in English.\n",
+  "root": {
+    "path": "D:\\桌面\\python\\classroom-buzzer-system-openspec\\.final-archive-20261129",
+    "source": "nearest"
+  }
+}

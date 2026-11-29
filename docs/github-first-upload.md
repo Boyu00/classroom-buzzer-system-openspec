@@ -65,7 +65,7 @@ openspec/
 
 1. 在 repository 的 Code 頁點 `Add file → Upload files`。
 2. 將第 3 步的檔案與資料夾內容拖進上傳區，等檔案清單出現。若 README 已有暫存版本，這次以完整 README 更新它。
-3. 檢查清單：根目錄 README、spec；下層有 `openspec/changes/build-classroom-buzzer/.openspec.yaml` 和五份能力 spec。
+3. 檢查清單：根目錄 README、spec；下層有 `openspec/changes/archive/2026-11-29-build-classroom-buzzer/.openspec.yaml` 和五份能力 spec。
 4. 提交訊息填 `docs: add initial OpenSpec proposal and member tasks`。
 5. 在提交選項選 `Create a new branch for this commit and start a pull request`，branch 名稱填 `docs/initial-openspec`，再點 `Propose changes`。若頁面先要求建立／選 branch，也可先由分支選單建立同名 branch，再上傳至該 branch。
 

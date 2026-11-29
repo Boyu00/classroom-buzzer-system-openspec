@@ -7,7 +7,8 @@
     "method": "user-confirmed-manual",
     "teacherAndAtLeastTwoStudentGroups": true,
     "sheetsImportAndOriginalCellWriteback": true,
-    "independentlyViewedByAI": false
+    "independentlyViewedByAI": false,
+    "peerPlaybackReview": "https://github.com/Boyu00/classroom-buzzer-system-openspec/pull/49#pullrequestreview-6102186601"
   },
   "reflection": {
     "file": "112502511_陳泓叡_軟體工程_期末專題_心得.pdf",
@@ -17,7 +18,8 @@
   },
   "form": {
     "responsible": "第23組組長（SpecKit 小組）",
-    "submitted": false
+    "submitted": false,
+    "handoffConfirmedByUser": true
   },
   "archivePerformed": false,
   "memberBReflection": {
@@ -39,5 +41,11 @@
       "independentlyChecked": false
     },
     "leaderReceiptConfirmed": false
-  }
+  },
+  "specKitDemo": {
+    "url": "https://www.youtube.com/watch?v=G2GbGRtLTDc",
+    "seconds": 241,
+    "contentConfirmedBy": "user explicitly confirmed teacher, >=2 student groups, online Sheets import and original-cell writeback"
+  },
+  "finalizationReport": "docs/final-verification-20261129/README.md"
 }
